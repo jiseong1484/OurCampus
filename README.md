@@ -38,8 +38,8 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-repo/happy-hour.git
-cd happy-hour/frontend
+git clone https://github.com/jiseong1484/OurCampus.git
+cd OurCampus/frontend
 ```
 
 ### 2. Install dependencies
